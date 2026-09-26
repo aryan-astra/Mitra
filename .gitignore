@@ -1,0 +1,6 @@
+# Real secrets: never commit. Anchored to the repo root so .env.example stays tracked.
+/.env
+# Negates the machine-wide global rule ".env.*" so the template stays committable.
+!.env.example
+__pycache__/
+*.zip
