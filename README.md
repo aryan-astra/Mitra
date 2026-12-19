@@ -1,5 +1,7 @@
 # Mitra
 
+> **Archived.** Development of this hackathon demo has ended. The source and setup notes remain available for reference.
+
 **Talk to your computer. Mitra gets it done.**
 
 Mitra is a local hackathon demo: voice or typed requests go to Sarvam, which can search/read supported files in a folder you explicitly choose, create Markdown, preview files in the app, browse public websites in a real Playwright-controlled Chromium session, and fill a harmless local mock form. Public browser pages are displayed as a captured screenshot in Mitra. It does not operate arbitrary desktop apps or run shell commands.
